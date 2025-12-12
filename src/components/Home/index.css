@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.home-container {
+  width: 90%;
+  max-width: 1110px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ipl-logo {
+  width: 40px;
+  height: 60px;
+  margin-right: 15px;
+}
+
+.dashboard-heading {
+  color: #ffffff;
+  font-size: 48px;
+}
+
+.team-cards-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-left: 0;
+  list-style-type: none;
+}

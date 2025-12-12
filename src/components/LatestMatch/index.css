@@ -1,0 +1,41 @@
+/* Write your CSS here */
+.latest-match-card {
+  background-color: #1e293b;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.latest-match-details-1 {
+  width: 30%;
+}
+
+.competing-team-name,
+.match-date,
+.match-venue,
+.match-result {
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.competing-team-logo {
+  width: 200px;
+}
+
+.latest-match-details-2 {
+  width: 30%;
+  text-align: right;
+}
+
+.details-heading {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.details-text {
+  color: #ffffff;
+  font-size: 14px;
+}

@@ -1,0 +1,53 @@
+/* Write your CSS here */
+.team-matches-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  width: 100%;
+}
+
+/* Add Gradients for each team */
+.KKR {
+  background-image: linear-gradient(to top, #1e293b, #5755a7);
+}
+.CSK {
+  background-image: linear-gradient(to top, #1e293b, #f7db00);
+}
+.RCB {
+  background-image: linear-gradient(to top, #1e293b, #d91c1f);
+}
+.SH {
+  background-image: linear-gradient(to top, #1e293b, #f26d22);
+}
+.MI {
+  background-image: linear-gradient(to top, #1e293b, #13418b);
+}
+.RR {
+  background-image: linear-gradient(to top, #1e293b, #da237b);
+}
+.KXP {
+  background-image: linear-gradient(to top, #1e293b, #a72035);
+}
+.DC {
+  background-image: linear-gradient(to top, #1e293b, #4f5db0);
+}
+
+.team-matches-content {
+  width: 90%;
+  max-width: 1110px;
+}
+
+.team-banner {
+  width: 100%;
+}
+
+.latest-matches-text {
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.recent-matches-list {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+}
